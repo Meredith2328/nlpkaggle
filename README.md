@@ -1,7 +1,7 @@
 # NLP Kaggle — Dialogue Summarization (nanogpt-fudan-CS30040)
 
-A comprehensive record of experiments for the Fudan NLP course dialogue summarization
-competition, achieving **public 0.4485 ( > top-1 0.4477)** and **private 0.4466 (best)**.
+A comprehensive record of experiments for [the Fudan NLP course dialogue summarization
+competition](https://www.kaggle.com/competitions/nanogpt-fudannlp-cs-30040/) , achieving **public 0.4485 ( > top-1 0.4477)** and **private 0.4466 (best)**.
 
 ## Competition Overview
 
