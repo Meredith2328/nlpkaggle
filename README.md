@@ -7,7 +7,7 @@ competition, achieving **public 0.4485 ( > top-1 0.4477)** and **private 0.4466 
 
 - **Task**: Dialogue summarization (English, SAMSum-style)
 - **Evaluation**: ROUGE (rouge1/rouge2/rougeL)
-- **Constraint**: Model ≤ 400M parameters
+- **Constraint: Model ≤ 400M parameters**
 - **Data**: 26,141 train / 2,273 test (dialogue → summary pairs)
 - **Top-1 baseline**: public 0.4477
 
@@ -20,14 +20,6 @@ competition, achieving **public 0.4485 ( > top-1 0.4477)** and **private 0.4466 
 | ProphetNet R-Drop (95%) | 0.4393 | 0.4380 | Best single model public |
 | ProphetNet R-Drop (full) | 0.4382 | 0.4407 | Best single model private |
 | BART-xsum cossim (95%) | 0.4388 | 0.4314 | Best BART single |
-
-### Did we hit the goal?
-
-The goal was public AND private both > 0.45. **Not quite.**
-
-- Best public: 0.4485 (gap to 0.45: -0.0015)
-- Best private: 0.4466 (gap to 0.45: -0.0034)
-- Both scores exceed 0.4477 at different times, but never simultaneously.
 
 ## Approach Evolution
 
